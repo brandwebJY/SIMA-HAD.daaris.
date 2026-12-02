@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --emerald-deep: #0f3d2e;
+  --gold-accent: #d99b26;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+/* Fluid Table Typography for Mobile & Desktop readability without clipping */
+.fluid-table th,
+.fluid-table td {
+  font-size: clamp(0.72rem, 1.35vw, 0.875rem);
+  line-height: 1.4;
+}
+
+/* Official A4 Print Styles */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only-a4 {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
